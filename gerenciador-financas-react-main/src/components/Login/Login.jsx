@@ -8,7 +8,7 @@ export default function Login({ onLogin }) {
     if (!user.trim()) return;
     onLogin(user);
   }
-
+//atualização
   return (
     <div className="login-container">
       <form onSubmit={handleSubmit}>
